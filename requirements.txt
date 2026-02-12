@@ -1,4 +1,12 @@
+# requests
+# pytest
+# pytest-mock
+# pytest-cov
+
+
+flask
 requests
 pytest
 pytest-mock
 pytest-cov
+pytest-benchmark
